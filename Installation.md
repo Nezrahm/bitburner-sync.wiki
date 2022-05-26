@@ -1,7 +1,7 @@
 # Prepare your environment
 
 ## Node.js®
-You need to have Node.js® installed and that can be done in a multitude of ways depending on your OS. But the most direct way is to use an installer from here: https://nodejs.org/en/download
+You need to have Node.js® installed and that can be done in a multitude of ways depending on your OS. But the most direct way is to use an installer from [here](https://nodejs.org/en/download).
 
 There is no hard requirement for a specific version, the LTS version is a safe bet.
 
