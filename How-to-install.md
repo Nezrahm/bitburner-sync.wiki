@@ -14,7 +14,7 @@ This is also where you access the unique auth/access token that you will need la
 
 ![image](https://user-images.githubusercontent.com/8653358/170451913-347f1767-d8ad-445c-ae94-a096288cd8de.png)
 
-# Install bitburner-sync
+# Get bitburner-sync
 1. You now need to create a directory/folder somewhere on your computer where you want to store the scripts for the game.
 1. Navigate to that directory inside a terminal window (powershell or similar).
 1. Execute `npm i bitburner-sync`
